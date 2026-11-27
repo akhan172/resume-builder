@@ -1,0 +1,17 @@
+# Personal Files
+profile.json
+resume.json
+output/
+
+# Stop tracking massive system/generated folders:
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Stop tracking editor/OS files:
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
