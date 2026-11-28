@@ -220,7 +220,7 @@ def add_project(story, item, styles):
     features = item.get("features") or []
     if features:
         for feature in features:
-            block.append(bullet(feature, styles, symbol="▸"))
+            block.append(bullet(feature, styles))
     elif item.get("description"):
         block.append(Paragraph(clean(item["description"]), styles["body"]))
 
@@ -304,7 +304,7 @@ def add_certifications(story, data, styles):
             entries.append(clean(label))
 
     for entry in entries:
-        story.append(Paragraph(f"▸  {entry}", styles["small"]))
+        story.append(Paragraph(f"•  {entry}", styles["small"]))
 
 
 def build_resume(data, output_path):
